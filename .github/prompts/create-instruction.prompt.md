@@ -1,0 +1,3 @@
+agent: Instructions Generator
+
+Take the information below and generate an agent instructions .md file for it in the /docs directory. if .md filename isprovided, use that, otherwise generate an appropriate filename based on the genereted content.Make sure the instructions are consise and not too long.Make sure to update the AGENTS.md filr to reference this new doc file.if no information is provided below, prompt the user to give the necessary details about the layer of the architecture or coding standards to dcocument.
