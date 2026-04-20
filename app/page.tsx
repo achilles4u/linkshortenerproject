@@ -8,7 +8,6 @@ import {
   Share2,
   Copy,
 } from "lucide-react";
-import { SignInButton } from "@/components/auth/sign-in-button";
 import { SignUpButton } from "@/components/auth/sign-up-button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -96,7 +95,6 @@ export default async function Home() {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
               <SignUpButton />
-              <SignInButton />
             </div>
 
             {/* Trust Indicators */}
@@ -188,7 +186,6 @@ export default async function Home() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <SignUpButton />
-            <SignInButton />
           </div>
         </div>
       </section>
